@@ -10,7 +10,7 @@
 
 Throughout the Advanced BIM course, our group explored how OpenBIM can support structural engineering through information extraction, analysis, verification and collaboration.
 
-Our initial focus was the structural capacity of existing steel columns. However, limitations in the available BIM information led us to develop a semi-automated tool for consistency checking between structural reports and IFC models.
+Our initial focus was the structural capacity of existing steel columns. However, limitations in the available BIM information led us to redefine our use case and develop a semi-automated tool for consistency checking between structural reports and IFC models.
 
 This assignment reflects on our collective work, individual learning experiences and the potential future applications of OpenBIM.
 
@@ -29,7 +29,14 @@ This assignment reflects on our collective work, individual learning experiences
 
 ### 2.1 Summary of Peer Feedback
 
-[Insert a summary of the feedback received on our A3 tutorial, including its strengths, suggested improvements and what we learned from the feedback.]
+[Insert a summary of the peer feedback received on our A3 tutorial, including its strengths, suggested improvements and what we learned from the feedback.]
+
+Our tutorial focused on GitHub branches and pull requests to demonstrate how team members can work independently, review changes and contribute to a shared BIM project.
+
+The tutorial is available as both written instructions and a practical video demonstration:
+
+- [Written Tutorial – A3](../A3/README.md)
+- [Video Tutorial](https://www.youtube.com/watch?v=ZSNLMRQG7_U)
 
 ### 2.2 Evaluation of the Developed Tool
 
@@ -41,19 +48,21 @@ The tool was developed using Python, IfcOpenShell and PyMuPDF. It extracts colum
 
 The tool processed 25 column records from the structural report and 211 columns from the IFC model. Of the 25 report records, 21 lacked sufficient dimensional information, while four had multiple possible IFC matches. No unique element matches could be confirmed.
 
-Although the tool does not address the original structural capacity calculation directly, it addresses the revised use case by identifying information that requires further engineering review. Both controlled comparison tests were successful.
+Although the tool does not directly address the original structural capacity calculation, it addresses the revised use case by identifying information that requires further engineering review. Both controlled comparison tests were successful.
 
 The development process demonstrated the importance of consistent identifiers, complete information and manual verification when using BIM data for engineering purposes.
 
-Further improvements could include location-based matching, information extraction from structural drawings and IDS validation.
+Future improvements could include location-based matching, information extraction from structural drawings and IDS validation.
+
+Further information about the implementation, results and limitations can be found in [A4 – Tool](../A4/README.md).
 
 ### 2.3 Application in Advanced Building Design
 
-The tool is primarily relevant during the design phase, when existing structural information must be reviewed and verified before engineering assessments and design decisions are made.
+The developed tool is primarily relevant during the design phase, when existing structural information must be reviewed and verified before engineering assessments and design decisions are made.
 
-It can support structural engineers by identifying missing or inconsistent information before performing detailed structural calculations.
+It can support structural engineers by identifying missing information and potential inconsistencies before performing detailed structural calculations.
 
-**Relevant Advanced Building Design stage(s):** [Insert Stage A, B, C and/or D.]
+**Relevant Advanced Building Design stage(s):** [Insert Stage A, B, C and/or D and explain why.]
 
 ---
 
@@ -63,7 +72,7 @@ It can support structural engineers by identifying missing or inconsistent infor
 
 Before starting this course, I had previous experience with BIM through my education in civil engineering and my professional experience in the construction industry. However, my experience was mainly focused on coordination, documentation and accessing project information rather than analysing the underlying BIM data.
 
-At the beginning of the course, I would consider myself closer to the OpenBIM Modeller role. Throughout the course, I have developed towards the OpenBIM Analyst role by gaining a better understanding of IFC data structures, information requirements and automated workflows.
+At the beginning of the course, I would consider myself at the Modeller level. By the end of the course, I consider myself to have reached the Analyst level, with a better understanding of IFC data structures, information requirements and automated BIM workflows.
 
 One of my most important learning outcomes was understanding that information available in BIM models is not necessarily complete or reliable. Our investigation demonstrated how missing information and inconsistent naming conventions can limit automated structural assessments.
 
@@ -75,21 +84,21 @@ Developing our tutorial on GitHub branches and pull requests improved my underst
 
 The course also helped me identify potential research questions for my master's thesis, such as how automated BIM data verification could improve the reliability of structural engineering assessments.
 
-I appreciated the freedom to define our own use case, although more guidance and practical examples at the beginning of the course would have been helpful.
+I would not have preferred less freedom in choosing our use case, as it allowed us to explore a topic relevant to our interest in structural engineering. However, more guidance and practical examples at the beginning of the course would have been helpful.
 
-The variety of tools introduced was valuable, but learning several unfamiliar tools simultaneously was sometimes challenging. Rather than removing specific tools, I would have preferred more introductory exercises in Python and IfcOpenShell.
+I think the number of tools introduced during the course was appropriate. I would not remove any specific tools, but I would have appreciated more introductory exercises, particularly in Python and IfcOpenShell.
 
 ### 3.3 Future Use of OpenBIM
 
-I can see myself using OpenBIM in my master's thesis, particularly in relation to structural engineering, information verification or automated data analysis.
+I can see myself using OpenBIM tools in my master's thesis, particularly if my research involves structural engineering, information verification or automated data analysis.
 
-Based on my previous experience in the construction industry, I also see considerable potential for OpenBIM in my professional career over the next ten years. Improved information exchange, automated data extraction and consistency checking could reduce manual work and support more reliable engineering decisions.
+Based on my previous experience in the construction industry, I also expect OpenBIM to be relevant to my professional career over the next ten years. Improved information exchange, automated data extraction and consistency checking could reduce manual work and support more reliable engineering decisions.
 
 ### 3.4 Wrap Up
 
 Throughout A1–A5, I developed a broader understanding of BIM beyond modelling and coordination.
 
-A1 and A2 taught me to critically evaluate available information and define structured engineering workflows. A3 improved my understanding of digital collaboration, while A4 demonstrated both the possibilities and limitations of automated BIM analysis.
+A1 and A2 taught me to critically evaluate available information and define structured engineering workflows. A3 improved my understanding of digital collaboration, while A4 demonstrated both the possibilities and limitations of automated BIM analysis. A5 allowed me to reflect on this learning process and identify areas for further development.
 
 Overall, the course has provided me with a stronger foundation for using OpenBIM as a tool for structural engineering, information verification and decision-making.
 
@@ -99,11 +108,11 @@ Overall, the course has provided me with a stronger foundation for using OpenBIM
 
 ### 4.1 Learning Experience
 
-<!-- Describe your OpenBIM level at the beginning and end of the course, what you learned and what you still need to learn. -->
+<!-- Describe your OpenBIM level at the beginning and end of the course, what you learned, what you still need to learn and how you might use OpenBIM in the future. -->
 
 ### 4.2 Process of Developing the Tutorial
 
-<!-- Reflect on the tutorial, potential thesis questions, freedom to choose the use case and the number of tools introduced. -->
+<!-- Reflect on the tutorial development, potential thesis questions, whether you would have preferred less freedom in choosing the use case, and whether the number of tools was appropriate. Explain if you would add or remove any tools. -->
 
 ### 4.3 Future Use of OpenBIM
 
@@ -119,11 +128,11 @@ Overall, the course has provided me with a stronger foundation for using OpenBIM
 
 ### 5.1 Learning Experience
 
-<!-- Describe your OpenBIM level at the beginning and end of the course, what you learned and what you still need to learn. -->
+<!-- Describe your OpenBIM level at the beginning and end of the course, what you learned, what you still need to learn and how you might use OpenBIM in the future. -->
 
 ### 5.2 Process of Developing the Tutorial
 
-<!-- Reflect on the tutorial, potential thesis questions, freedom to choose the use case and the number of tools introduced. -->
+<!-- Reflect on the tutorial development, potential thesis questions, whether you would have preferred less freedom in choosing the use case, and whether the number of tools was appropriate. Explain if you would add or remove any tools. -->
 
 ### 5.3 Future Use of OpenBIM
 
@@ -132,6 +141,16 @@ Overall, the course has provided me with a stronger foundation for using OpenBIM
 ### 5.4 Wrap Up
 
 <!-- Summarise your individual learning journey through A1–A5. -->
+
+---
+
+## 6. Group Conclusion
+
+The progression through A1–A5 demonstrated how OpenBIM can support structural engineering through structured workflows, digital collaboration and automated information processing.
+
+Our project also highlighted that successful automation depends on the quality, completeness and consistency of the available information. Automated tools can support engineering decisions, but their results must be interpreted critically and verified when necessary.
+
+Together, our [A3 tutorial](../A3/README.md), [A4 tool](../A4/README.md) and individual reflections in A5 demonstrate the development of our understanding and practical application of OpenBIM throughout the course.
 
 ---
 
