@@ -49,7 +49,7 @@ By identifying missing information and potential inconsistencies between structu
 
 The tool could also be used during later design stages as a quality assurance measure to check the consistency of updated models and structural documentation.
 
-**Relevant Advanced Building Design stage(s):** [To be confirmed.]
+**Relevant Advanced Building Design stage(s):** ( Stage A, B, C and/ or D) (skil ekki hvað hann vill hérna)
 
 ---
 
