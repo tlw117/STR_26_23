@@ -27,42 +27,31 @@ This assignment reflects on our collective work, individual learning experiences
 
 ## 2. Group Reflection
 
-### 2.1 Summary of Peer Feedback
-
-[Insert a summary of the peer feedback received on our A3 tutorial, including its strengths, suggested improvements and what we learned from the feedback.]
-
-Our tutorial focused on GitHub branches and pull requests to demonstrate how team members can work independently, review changes and contribute to a shared BIM project.
-
-The tutorial is available as both written instructions and a practical video demonstration:
-
-- [Written Tutorial – A3](../A3/README.md)
-- [Video Tutorial](https://www.youtube.com/watch?v=ZSNLMRQG7_U)
-
-### 2.2 Evaluation of the Developed Tool
+### 2.1 Did the Tool Address the Identified Use Case?
 
 Our original use case focused on assessing the axial capacity of the S206 steel columns in Building 2606. However, these columns could not be identified in the available IFC model, which instead contained concrete columns.
 
-This led us to redefine our use case and develop a Semi-Automated BIM–Report Consistency Checker using a structural report and IFC model from Building 308.
+We therefore redefined our use case and developed a Semi-Automated BIM–Report Consistency Checker using a structural report and IFC model from Building 308.
 
-The tool was developed using Python, IfcOpenShell and PyMuPDF. It extracts column information, compares available identifiers, materials and dimensions, and highlights missing information and ambiguous matches.
+The tool addressed our revised use case by extracting and comparing structural information and identifying missing data and ambiguous matches. Of the 25 column records extracted from the structural report, 21 lacked sufficient dimensional information, while four had multiple possible IFC matches. No unique element matches could be confirmed.
 
-The tool processed 25 column records from the structural report and 211 columns from the IFC model. Of the 25 report records, 21 lacked sufficient dimensional information, while four had multiple possible IFC matches. No unique element matches could be confirmed.
+Although the original structural capacity assessment was not completed, the revised tool demonstrated the importance of verifying the quality and completeness of BIM information before performing structural calculations.
 
-Although the tool does not directly address the original structural capacity calculation, it addresses the revised use case by identifying information that requires further engineering review. Both controlled comparison tests were successful.
+As a group, we learned that automated BIM tools can support engineering assessments, but their effectiveness depends on the reliability and consistency of the available information. Manual verification and engineering judgement remain essential.
 
-The development process demonstrated the importance of consistent identifiers, complete information and manual verification when using BIM data for engineering purposes.
+Further information about the tool and its results can be found in [A4 – Tool](../A4/README.md).
 
-Future improvements could include location-based matching, information extraction from structural drawings and IDS validation.
+### 2.2 Application in Advanced Building Design
 
-Further information about the implementation, results and limitations can be found in [A4 – Tool](../A4/README.md).
+The developed tool is particularly relevant during the early design stages, when existing structural information is collected, reviewed and verified before detailed engineering assessments are performed.
 
-### 2.3 Application in Advanced Building Design
+By identifying missing information and potential inconsistencies between structural reports and IFC models, the tool can support structural engineers in establishing reliable input data for structural calculations and design decisions.
 
-The developed tool is primarily relevant during the design phase, when existing structural information must be reviewed and verified before engineering assessments and design decisions are made.
+The tool could also be used during later design stages as a quality assurance measure to check the consistency of updated models and structural documentation.
 
-It can support structural engineers by identifying missing information and potential inconsistencies before performing detailed structural calculations.
+**Relevant Advanced Building Design stage(s):** [To be confirmed.]
 
-**Relevant Advanced Building Design stage(s):** [Insert Stage A, B, C and/or D and explain why.]
+---
 
 ---
 
