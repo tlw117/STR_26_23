@@ -82,7 +82,7 @@ I would like to further develop my Python and IfcOpenShell skills to become more
 
 Developing our tutorial on GitHub branches and pull requests improved my understanding of version control and structured collaboration. I learned how team members can work independently, review changes and contribute to a shared project in an organised way.
 
-The course also helped me identify potential research questions for my master's thesis, such as how automated BIM data verification could improve the reliability of structural engineering assessments.
+Although I do not currently see OpenBIM as a main focus of my master's thesis, the course has helped me develop useful skills in defining problems, identifying information requirements and evaluating the reliability of available data. These skills could be valuable in future research, regardless of the specific thesis topic.
 
 I would not have preferred less freedom in choosing our use case, as it allowed us to explore a topic relevant to our interest in structural engineering. However, more guidance and practical examples at the beginning of the course would have been helpful.
 
@@ -90,10 +90,11 @@ I think the number of tools introduced during the course was appropriate. I woul
 
 ### 3.3 Future Use of OpenBIM
 
-I can see myself using OpenBIM tools in my master's thesis, particularly if my research involves structural engineering, information verification or automated data analysis.
+My main academic interest is structural engineering, and I currently see my master's thesis focusing more directly on this field rather than on OpenBIM. However, depending on the chosen topic, some of the tools and methods introduced in this course could still be useful.
 
-Based on my previous experience in the construction industry, I also expect OpenBIM to be relevant to my professional career over the next ten years. Improved information exchange, automated data extraction and consistency checking could reduce manual work and support more reliable engineering decisions.
+I see greater potential for using OpenBIM in my professional career over the next ten years. Based on my previous experience in the construction industry, I recognise the importance of efficient information exchange, coordination and reliable project documentation.
 
+I believe that automated data extraction and consistency checking could reduce manual work, improve collaboration between project stakeholders and support more reliable engineering decisions.
 ### 3.4 Wrap Up
 
 Throughout A1–A5, I developed a broader understanding of BIM beyond modelling and coordination.
