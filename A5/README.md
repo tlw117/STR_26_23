@@ -51,6 +51,7 @@ The tool could also be used during later design stages as a quality assurance me
 
 **Relevant Advanced Building Design stage(s):** ( Stage A, B, C and/ or D) (skil ekki hvað hann vill hérna)
 
+The tool is most relevant in Stage A, where existing building information is reviewed before further structural assessments. It could also be used in Stages B and C to check consistency between updated IFC models and structural documentation during design development.
 ---
 
 ---
