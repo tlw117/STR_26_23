@@ -133,19 +133,40 @@ Overall, the course gave me a better understanding of OpenBIM and its limitation
 
 ### 5.1 Learning Experience
 
-<!-- Describe your OpenBIM level at the beginning and end of the course, what you learned, what you still need to learn and how you might use OpenBIM in the future. -->
+Before this course, I had mostly used BIM to look at models and find information. I had not really worked with the data behind the model. At the beginning of the course I would place myself at the Modeller level. By the end I think I have reached the Analyst level. I now understand how IFC files are structured and how information can be extracted from them with Python and IfcOpenShell.
+
+The most important thing I learned came from our own project. Our first idea was to check if the S206 steel columns in Building 2606 could carry a two-storey extension. When we started working on it, we found that the columns described in the report were not in the IFC model. The model had concrete columns instead. At first this felt like a dead end, but it ended up giving us our new idea. If the model and the report don't match, that is a problem engineers need to find before they start calculating. So we built a tool that compares a structural report with an IFC model and shows where information is missing or unclear.
+
+This taught me that you can't just trust the information in a BIM model. You have to check it first. It also showed me that a use case can change along the way, and that a problem you run into can turn into the project itself.
+
+I still need to get better at Python and IfcOpenShell so I can write scripts more on my own. I would also like to learn more about IDS, because it could be used to check if a model has the information you need before you start working with it.
 
 ### 5.2 Process of Developing the Tutorial
 
-<!-- Reflect on the tutorial development, potential thesis questions, whether you would have preferred less freedom in choosing the use case, and whether the number of tools was appropriate. Explain if you would add or remove any tools. -->
+Our tutorial was about GitHub branches and pull requests, and we also made a video for it. Before this course I had not really used GitHub. I found it a bit confusing at first, but once I understood how branches, commits and pull requests work, I thought it was a really nice tool. It made it much easier for us to work on the same code at the same time without overwriting each other's work. We could each work on our own branch, and then review the changes before they were merged.
+
+Making the tutorial helped me understand GitHub better myself, because I had to explain each step clearly so others could follow it.
+
+The course helped me think about questions that could be useful for my thesis, for example how to know if the information you are using is reliable, and how much of a workflow can be automated. I will definitely use GitHub for my master's thesis, both for keeping track of my code and files and for keeping a history of the changes I make.
+
+I liked having freedom in choosing the use case, because it let us work on something related to structures. It was also what made it possible for us to change our idea when we found the mismatch. But some more guidance at the start would have helped us get going faster.
+
+I think the number of tools was okay. I would not remove any, but I would have liked more small exercises in Python and IfcOpenShell early in the course.
 
 ### 5.3 Future Use of OpenBIM
 
-<!-- Discuss how you might use OpenBIM in your master's thesis and professional career over the next ten years. -->
+I will use GitHub in my master's thesis. Whether I use other OpenBIM tools depends on the topic, but if the thesis involves existing buildings or BIM models, I could use IfcOpenShell to extract and check information.
+
+In my professional life over the next ten years, I think I am likely to use OpenBIM. More and more projects use BIM models, and being able to check that the model and the documents agree with each other could save a lot of time and prevent mistakes. I also think the way of working in GitHub, with clear versions and reviewed changes, is useful for any project where many people work together.
 
 ### 5.4 Wrap Up
 
-<!-- Summarise your individual learning journey through A1–A5. -->
+In A1 we investigated a claim about the S206 columns and found that the model and the report did not match. In A2 we defined our use case and made our workflows. In A3 we made a tutorial on GitHub branches and pull requests, which is where I first really learned to use GitHub. In A4 we built our tool, which came directly from the problem we found in A1. In A5 I have looked back on what I learned.
+
+Overall, the biggest things I take with me from this course are that BIM information always needs to be checked, that a problem along the way can lead to a better idea, and that GitHub is a tool I will keep using.
+
+---
+
 
 ---
 
