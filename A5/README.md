@@ -59,8 +59,6 @@ The tool is most relevant in Stage A, where existing building information is rev
 
 ---
 
----
-
 ## 3. Individual Reflection – Sóley
 
 ### 3.1 Learning Experience
