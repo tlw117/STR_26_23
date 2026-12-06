@@ -98,19 +98,28 @@ Overall, the course has provided me with a stronger foundation for using OpenBIM
 
 ### 4.1 Learning Experience
 
-<!-- Describe your OpenBIM level at the beginning and end of the course, what you learned, what you still need to learn and how you might use OpenBIM in the future. -->
+Before this course, I was familiar with BIM from summer job at a contractor, where the department I worked in used BIM models received from different designers. However, I did not work directly with BIM myself and had limited experience with it from my previous studies.
+
+At the beginning of the course, I would consider myself at the Modeller level, and now I would say I am closer to the Analyst level. I have gained a better understanding of IFC data, Python and how BIM information can be extracted and compared. However, I still need more practice to use these tools independently.
 
 ### 4.2 Process of Developing the Tutorial
 
-<!-- Reflect on the tutorial development, potential thesis questions, whether you would have preferred less freedom in choosing the use case, and whether the number of tools was appropriate. Explain if you would add or remove any tools. -->
+Developing the GitHub tutorial helped me understand branches, pull requests and how they can be used for collaboration. I also found this useful when working on our own tool.
+
+I liked having some freedom to choose our use case, but at times it was difficult to know what was expected. More practical examples and guidance at the beginning would have been helpful, especially with Python. I think we were introduced to enough tools, and I would rather have spent more time understanding them than learning additional ones.
 
 ### 4.3 Future Use of OpenBIM
 
-<!-- Discuss how you might use OpenBIM in your master's thesis and professional career over the next ten years. -->
+My main interests are structural engineering and building design, so I am not sure whether OpenBIM will be a central part of my master's thesis. However, I can see how it could be useful for accessing and checking structural information.
+
+In my future career, I expect to encounter BIM models, particularly in projects involving designers, engineers and contractors. I also see potential in using automated tools to reduce manual work and identify inconsistencies.
 
 ### 4.4 Wrap Up
 
-<!-- Summarise your individual learning journey through A1–A5. -->
+Throughout A1–A5, I gained a better understanding of what BIM can be used for beyond viewing models. The most challenging part was developing our tool, especially when we realised that our original approach would not work with the available data.
+
+Overall, the course gave me a better understanding of OpenBIM and its limitations, although I still feel I need more hands-on experience to use the tools confidently.
+
 
 ---
 
